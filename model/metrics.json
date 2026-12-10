@@ -1,0 +1,47 @@
+{
+  "dataset": "HC3 (Hello-SimpleAI/HC3, CC-BY-SA-4.0) open_qa+wiki_csai+medicine+finance",
+  "total": 6000,
+  "human": 3000,
+  "ai": 3000,
+  "train": 4800,
+  "test": 1200,
+  "accuracy": 0.9575,
+  "f1_ai": 0.9575,
+  "confusion_matrix": [
+    [
+      575,
+      25
+    ],
+    [
+      26,
+      574
+    ]
+  ],
+  "report": {
+    "human": {
+      "precision": 0.956738768718802,
+      "recall": 0.9583333333333334,
+      "f1-score": 0.9575353871773522,
+      "support": 600.0
+    },
+    "ai": {
+      "precision": 0.9582637729549248,
+      "recall": 0.9566666666666667,
+      "f1-score": 0.957464553794829,
+      "support": 600.0
+    },
+    "accuracy": 0.9575,
+    "macro avg": {
+      "precision": 0.9575012708368634,
+      "recall": 0.9575,
+      "f1-score": 0.9574999704860906,
+      "support": 1200.0
+    },
+    "weighted avg": {
+      "precision": 0.9575012708368634,
+      "recall": 0.9575,
+      "f1-score": 0.9574999704860905,
+      "support": 1200.0
+    }
+  }
+}
