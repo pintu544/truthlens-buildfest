@@ -7,5 +7,5 @@
 6. Signals? Sentence-length burstiness, lexical diversity, punctuation, common AI-phrase hits — computed features, honestly named.
 7. Failure modes? Empty/short text → ask for more; model file missing → error state.
 8. Deferred? Image/audio/video detection, accounts, history.
-9. Deploy? Personal Vercel, public GitHub pintu544.
+9. Deploy? Personal Vercel, public GitHub repository.
 10. Submission? Prepare all 10 Unstop fields in file; do not submit final form.
